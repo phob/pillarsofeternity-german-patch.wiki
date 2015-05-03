@@ -51,7 +51,6 @@ Ersetzt werden die Token:
 * [Player Subrace]
 * [Player Class]
 * [Player Culture]
-
 * [Slot i]
 * [SkillCheck i]
 * [NPCBacker]
@@ -60,5 +59,6 @@ wobei i eine Zahl ist
 
 ## Formatstring für Farbe
 * [NGUITools.EncodeColor(Color.white)]{0}[-]
+
 EncodeColor haben wir zwar nicht, aber da da eine Hexzahl rauskommt, 6 Stellig, rrggbb, sollte man das hinbekommen ;)
 Damit das greift muss der geladene Text durch einen Formatter gehen, ist auszuprobieren.
