@@ -16,6 +16,7 @@
 * kith => Gestandene
 * watcher => Wächter
 * will-o-wisp => [Irrlicht](http://de.wikipedia.org/wiki/Irrlicht)
+* niedergeschlagen => niedergsestreckt
 
 ## Satzzeichen
 
@@ -59,6 +60,7 @@ wobei i eine Zahl ist
 
 ## Formatstring für Farbe
 * [NGUITools.EncodeColor(Color.white)]{0}[-]
+* [FF0000]Roter Text (müsst ihr euch jetzt vorstellen)[-]
 
 EncodeColor haben wir zwar nicht, aber da da eine Hexzahl rauskommt, 6 Stellig, rrggbb, sollte man das hinbekommen ;)
 Damit das greift muss der geladene Text durch einen Formatter gehen, ist auszuprobieren.
