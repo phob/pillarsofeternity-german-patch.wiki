@@ -18,6 +18,23 @@
 * will-o-wisp => [Irrlicht](http://de.wikipedia.org/wiki/Irrlicht)
 * niedergeschlagen => niedergsestreckt
 
+## Herkunftsbezeichnungen
+* (Eir) Glanfath
+ * Glanfathaner
+ * glanfathanisch
+* Dyrwald
+ * Dyrwälder
+ * dyrwälderisch
+* Aedyr
+ * Aedyrer
+ * aedyrisch
+* Eothas
+ * Eothasier
+ * eothasisch
+* Readceras
+ * Readceraner
+ * readceranisch
+
 ## Satzzeichen
 
 ### [Auslassungspunkte/Ellipse (…)](http://www.duden.de/sprachwissen/rechtschreibregeln/auslassungspunkte)
