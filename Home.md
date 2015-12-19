@@ -72,6 +72,9 @@ Ersetzt werden die Token:
 * [Slot i]
 * [SkillCheck i]
 * [NPCBacker]
+Im Addon auch:
+* [Specified i]
+* 
 
 wobei i eine Zahl ist
 
